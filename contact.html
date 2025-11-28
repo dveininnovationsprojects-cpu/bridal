@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact & Bookings | BridalGlow Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact BridalGlow Studio for bridal makeup, mehndi and beauty bookings." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">BG</div>
+        <div class="brand-text">
+          <span class="brand-name">BridalGlow Studio</span>
+          <span class="brand-tag">Bridal Makeup · Beauty Lounge · Mehndi Art</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" class="">Home</a>
+        <a href="services.html" class="">Services</a>
+        <a href="bridal.html" class="">Bridal Looks</a>
+        <a href="mehndi.html" class="">Mehndi Art</a>
+        <a href="packages.html" class="">Packages</a>
+        <a href="gallery.html" class="">Gallery</a>
+        <a href="testimonials.html" class="">Reviews</a>
+        <a href="academy.html" class="">Academy</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1>Contact & bookings</h1>
+          <p class="lead">
+            Share your wedding dates, city and functions. The team will usually call back within one working day
+            in a real setup.
+          </p>
+          <div class="contact-card">
+            <h2>Studio details</h2>
+            <p>
+              BridalGlow Studio<br />
+              2nd Floor, Glow Plaza<br />
+              Wedding Street, Bengaluru · India
+            </p>
+            <p>
+              Phone: +91-90000-78945<br />
+              Email: bookings@bridalglowstudio.in
+            </p>
+            <p class="small">
+              This demo form shows a confirmation alert instead of sending a real email or WhatsApp.
+            </p>
+          </div>
+        </div>
+        <div>
+          <form class="form" id="contactForm">
+            <div class="form-row">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" />
+            </div>
+            <div class="form-row">
+              <label for="city">City *</label>
+              <input type="text" id="city" required />
+            </div>
+            <div class="form-row">
+              <label for="events">Functions you need us for *</label>
+              <select id="events" required>
+                <option value="">Select</option>
+                <option>Engagement only</option>
+                <option>Wedding / muhurtham only</option>
+                <option>Engagement + Wedding</option>
+                <option>Full bridal (engagement, mehndi, wedding, reception)</option>
+                <option>Family & bridesmaids only</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Wedding dates & notes *</label>
+              <textarea id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>BridalGlow Studio</h4>
+        <p>Bridal-ready looks, curated mehndi and calm beauty rituals for your biggest days.</p>
+      </div>
+      <div>
+        <h5>Studio Address</h5>
+        <p>
+          2nd Floor, Glow Plaza<br />
+          Wedding Street, Bengaluru · India
+        </p>
+      </div>
+      <div>
+        <h5>Bookings</h5>
+        <p>
+          +91-90000-78945<br />
+          bookings@bridalglowstudio.in
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> BridalGlow Studio. Demo front-end for a bridal & beauty brand.</p>
+    </div>
+  </footer>
+  <div id="chatbot-root"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
